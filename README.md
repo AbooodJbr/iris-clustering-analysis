@@ -1,4 +1,4 @@
-# Cluster Analysis (Iris dataset)
+# iris-clustering-analysis
 
 Notebook-based exploration of the Iris dataset with clustering algorithms (K-Means, Agglomerative, DBSCAN) and basic evaluation metrics.
 
@@ -29,4 +29,4 @@ Follow the cells in order; clustering outputs are written to the CSV files liste
 ## Notes
 - Tested with Python 3.11+. If you use another version, keep package versions compatible with scikit-learn 1.4+.
 - The notebook uses only in-memory Iris data (no external downloads required).
-# iris-clustering-analysis
+
